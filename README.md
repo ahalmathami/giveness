@@ -48,5 +48,9 @@ Environment variables:
 
 ## Team | فريق المشروع
 
-- [ahalmathami](https://github.com/ahalmathami)
-- [ziz-21](https://github.com/ziz-21)
+Designed and developed jointly by both team members, who worked together on every part of the project: frontend, backend, database and AI integration.
+
+عمل عضوا الفريق معًا على جميع أجزاء المشروع: الواجهات، والخادم، وقاعدة البيانات، وتكامل الذكاء الاصطناعي.
+
+- [ahalmathami](https://github.com/ahalmathami): Full-stack developer
+- [ziz-21](https://github.com/ziz-21): Full-stack developer
