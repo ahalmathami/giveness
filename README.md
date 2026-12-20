@@ -45,3 +45,8 @@ Environment variables:
 - `DATABASE_URL`: PostgreSQL connection string
 - `ADMIN_ACCESS_CODE`: access code for the admin login
 - `AI_INTEGRATIONS_GEMINI_API_KEY` / `AI_INTEGRATIONS_GEMINI_BASE_URL`: Gemini API access (optional; falls back to rule-based scoring)
+
+## Team | فريق المشروع
+
+- [ahalmathami](https://github.com/ahalmathami)
+- [ziz-21](https://github.com/ziz-21)
